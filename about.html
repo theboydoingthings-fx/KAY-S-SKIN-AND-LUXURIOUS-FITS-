@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>About – Kay’s Skin & Luxurious Fits</title>
+<meta name="description" content="Kay’s Skin & Luxurious Fits is your boutique for skincare, clothing, shoes and designer bags. Learn who we are and how ordering works.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,500;0,700;1,500&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FFEAF4;--surface:#fff;--ink:#4A0B2E;--muted:#9B3C6E;--accent:#FFC93C;--line:#FFC2E0;--hero:#D4006E;--hero-ink:#FFF5FA;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#2B0A1E;--surface:#3F1030;--ink:#FFE8F3;--muted:#F0A6CB;--accent:#FFC93C;--line:#611A47;--hero:#A60052;--hero-ink:#FFF5FA;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#2B0A1E;--surface:#3F1030;--ink:#FFE8F3;--muted:#F0A6CB;--accent:#FFC93C;--line:#611A47;--hero:#A60052;--hero-ink:#FFF5FA;color-scheme:dark}
+*{box-sizing:border-box;margin:0}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.6 Jost,system-ui,sans-serif}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+header{display:flex;justify-content:space-between;align-items:center;padding:18px 5vw;background:var(--hero);color:var(--hero-ink)}
+.logo{font:700 17px/1.15 "Bodoni Moda",Georgia,serif;text-decoration:none;letter-spacing:.02em;max-width:11em}
+nav{display:flex;gap:22px;align-items:center;font-size:15px}
+nav a{text-decoration:none}
+.cart{background:none;border:1px solid currentColor;color:inherit;border-radius:999px;padding:6px 16px;font:inherit;cursor:pointer}
+.hero{background:var(--hero);color:var(--hero-ink);padding:8vh 5vw 10vh;overflow:hidden}
+.hero h1{font:700 clamp(54px,15vw,190px)/.88 "Bodoni Moda",Georgia,serif;letter-spacing:-.03em;max-width:12ch}
+.hero h1 em{font-style:italic;font-weight:500;color:var(--accent)}
+.hero-row{display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:flex-end;margin-top:6vh}
+.hero p{max-width:34ch;color:#FFF5FA;font-size:18px}
+.btn{display:inline-block;background:var(--accent);color:#3A0F24;text-decoration:none;padding:14px 30px;border-radius:999px;font-weight:500}
+section{padding:9vh 5vw}
+h2{font:500 clamp(30px,5vw,52px)/1.1 "Bodoni Moda",Georgia,serif}
+.tabs{display:flex;gap:10px;flex-wrap:wrap;margin:26px 0 34px}
+.tab{border:1px solid var(--line);background:none;color:var(--ink);padding:9px 20px;border-radius:999px;font:inherit;cursor:pointer}
+.tab[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:26px 20px}
+.card{display:flex;flex-direction:column;gap:10px}
+.card[hidden]{display:none}
+.tile{aspect-ratio:4/5;border-radius:4px;display:grid;place-items:center;overflow:hidden}
+.tile img{width:100%;height:100%;object-fit:cover;display:block}
+.tile svg{width:52%;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.name{font-weight:500}
+.meta{color:var(--muted);font-size:14px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.add{border:1px solid var(--ink);background:none;color:var(--ink);border-radius:999px;padding:5px 16px;font:inherit;font-size:14px;cursor:pointer}
+.add:hover{background:var(--ink);color:var(--bg)}
+.promise{background:var(--surface);display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:34px}
+.promise h3{font:500 22px "Bodoni Moda",Georgia,serif;margin-bottom:6px}
+.promise p{color:var(--muted)}
+footer{background:var(--hero);color:var(--hero-ink);padding:8vh 5vw 6vh}
+footer h2{max-width:16ch}
+form{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0}
+input{flex:1 1 240px;max-width:380px;padding:13px 20px;border-radius:999px;border:1px solid #E58BB0;background:transparent;color:inherit;font:inherit}
+.small{color:#F5B9CF;font-size:14px}
+#toast{z-index:30;position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translate(-50%,120px);background:var(--ink);color:var(--bg);padding:12px 22px;border-radius:999px;transition:transform .25s}
+#toast.on{transform:translate(-50%,0)}
+.sticker{margin-left:auto;width:clamp(100px,26vw,170px);aspect-ratio:1;border-radius:50%;background:var(--accent);color:#3A0F24;display:grid;place-content:center;text-align:center;font:500 14px/1.1 Jost,sans-serif;transform:rotate(12deg)}
+.sticker b{font:700 clamp(28px,7vw,48px)/1 "Bodoni Moda",Georgia,serif}
+.marq{background:var(--accent);color:#3A0F24;overflow:hidden;white-space:nowrap;font:700 20px/1 "Bodoni Moda",Georgia,serif;padding:14px 0}
+.track{display:inline-flex;animation:mq 24s linear infinite}
+.track span{padding-right:1.2em}
+@keyframes mq{to{transform:translateX(-50%)}}
+.drawer{position:fixed;top:0;right:0;height:100%;width:min(400px,100%);background:var(--surface);color:var(--ink);transform:translateX(100%);visibility:hidden;transition:transform .25s,visibility .25s;z-index:20;display:flex;flex-direction:column;padding:calc(18px + env(safe-area-inset-top,0px)) 20px calc(18px + env(safe-area-inset-bottom,0px))}
+.drawer.open{transform:none;visibility:visible}
+#scrim{position:fixed;inset:0;background:rgba(40,0,25,.5);opacity:0;pointer-events:none;transition:opacity .25s;z-index:19}
+#scrim.on{opacity:1;pointer-events:auto}
+.dh{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+.dh h3{font:500 26px "Bodoni Moda",Georgia,serif}
+.dh button,.qty button{border:1px solid var(--ink);background:none;color:var(--ink);cursor:pointer;font:inherit;border-radius:50%;width:32px;height:32px}
+#lines{flex:1;overflow:auto}
+.line{display:flex;justify-content:space-between;gap:10px;padding:14px 0;border-bottom:1px solid var(--line)}
+.qty{display:flex;align-items:center;gap:10px;margin-top:8px}
+.df{padding-top:16px}
+.df .row{margin-bottom:14px;font-size:18px}
+.df .btn{width:100%;border:0;cursor:pointer;font:inherit;font-weight:500}
+.df .btn.alt{margin-top:10px;background:none;border:1px solid var(--ink);color:var(--ink)}
+.df .note{color:var(--muted);font-size:13px;margin-top:10px}
+.empty{color:var(--muted);padding:20px 0}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+
+.hero.sm{padding:8vh 5vw}
+.hero.sm h1{font-size:clamp(44px,10vw,110px);max-width:14ch;line-height:.95}
+.story{max-width:760px;font-size:19px;line-height:1.7}
+.story p+p{margin-top:1em}
+.steps{counter-reset:s}
+.steps div{counter-increment:s}
+.steps h3::before{content:counter(s);display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--accent);color:#3A0F24;font:700 17px Jost,sans-serif;margin-right:10px;vertical-align:middle}
+.contact{text-align:center}
+.contact .actions{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:26px}
+.contact .btn.alt{background:none;border:1px solid var(--ink);color:var(--ink)}
+</style>
+</head>
+<body>
+<header>
+  <a class="logo" href="index.html">Kay’s Skin & Luxurious Fits</a>
+  <nav><a href="index.html#shop">Shop</a><a href="about.html" aria-current="page">About</a></nav>
+</header>
+
+<main>
+<div class="hero sm">
+  <h1>Beauty, <em>made personal.</em></h1>
+</div>
+
+<section>
+  <h2>Our story</h2>
+  <div class="story" style="margin-top:22px">
+    <p>Kay’s Skin & Luxurious Fits is a boutique for people who want to look and feel their best, from glowing skin to standout shoes and designer bags.</p>
+    <p>Every piece in the collection is chosen by hand, because we believe luxury should feel personal and not mass-produced. When you order, you’re talking to us directly, not to a faceless checkout.</p>
+  </div>
+</section>
+
+<section class="promise">
+  <div><h3>Skincare</h3><p>Serums, moisturizers and body care for a healthy, radiant glow.</p></div>
+  <div><h3>Clothing</h3><p>Elegant, well-cut pieces that make getting dressed easy.</p></div>
+  <div><h3>Shoes</h3><p>Statement heels and everyday favorites in quality finishes.</p></div>
+  <div><h3>Designer bags</h3><p>Structured, timeless bags to finish every outfit.</p></div>
+</section>
+
+<section>
+  <h2>How ordering works</h2>
+  <div class="promise steps" style="background:none;padding:34px 0 0">
+    <div><h3>Choose your pieces</h3><p>Browse the shop and add your favorites to the cart.</p></div>
+    <div><h3>Send your order</h3><p>Tap WhatsApp or Email in the cart and your order is written out for you.</p></div>
+    <div><h3>We confirm and ship</h3><p>We confirm payment and delivery with you, then ship within 7–14 days.</p></div>
+  </div>
+</section>
+
+<section class="contact" style="background:var(--surface)">
+  <h2>Let’s talk</h2>
+  <p style="color:var(--muted);margin-top:10px">Questions about a product, size or delivery? Message us anytime.</p>
+  <div class="actions">
+    <a class="btn" href="https://wa.me/260778439594" target="_blank" rel="noopener">Chat on WhatsApp</a>
+    <a class="btn alt" href="mailto:imataasepho30@gmail.com">Send an email</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <h2>Thank you for shopping with us.</h2>
+  <p class="small" style="margin-top:18px"><a href="index.html">Back to the shop</a> · © 2026 Kay’s Skin & Luxurious Fits.</p>
+</footer>
+</body>
+</html>
